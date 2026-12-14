@@ -1,6 +1,6 @@
 # iMessage Exporter GUI · Archive handoff
 
-Archived on 2026-12-14. The last published version is [v0.2.2](https://github.com/A1mAssist/imessage-exporter-gui/releases/tag/v0.2.2) (2026-07-08, commit `2feb874`). Clone `main` for the same application source plus updated documentation and screenshots. The [June handoff](./HANDOFF_2026-06-18.md) describes an older 0.2.0 ZIP. No ZIP overlay is needed.
+Archived on 2026-12-14. The last published version is [v0.2.2](https://github.com/A1mAssist/imessage-exporter-gui/releases/tag/v0.2.2) (2026-07-08, commit `2feb874`). Clone `main` for the same application source plus updated documentation, screenshots and a refreshed npm development lockfile. To inspect the exact release tree, run `git switch --detach v0.2.2` after cloning. The [June handoff](./HANDOFF_2026-06-18.md) describes an older 0.2.0 ZIP. No ZIP overlay is needed.
 
 ## Run from a fresh Windows checkout
 
