@@ -2,6 +2,8 @@
 
 [English](./README.md)
 
+**项目已归档。** [下载 v0.2.2](https://github.com/A1mAssist/imessage-exporter-gui/releases/tag/v0.2.2) · [查看开发交接文档](./docs/HANDOFF.md)
+
 `iMessage Exporter GUI` 是内置
 [`imessage-exporter`](https://github.com/ReagentX/imessage-exporter) Rust 引擎的桌面应用，
 可以把本机 iOS 备份或 macOS `chat.db` 里的短信/iMessage 导出为 HTML、TXT 或 JSONL。
@@ -28,7 +30,7 @@
 
 - Windows：普通个人安装推荐下载 `.exe` 安装包。
 - Windows 托管部署：如果软件分发或管理员策略要求 MSI，请下载 `.msi`。
-- macOS Apple Silicon 或 Intel：下载 `.dmg`。
+- macOS：使用 Apple 芯片的 Mac 请下载以 `aarch64.dmg` 结尾的安装包。v0.2.2 未发布 Intel 版安装包。
 
 当前安装包还没有代码签名，所以系统可能会弹出安全提示：
 

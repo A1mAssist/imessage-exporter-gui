@@ -2,6 +2,8 @@
 
 [中文说明](./README.zh-CN.md)
 
+**Archived.** [Download v0.2.2](https://github.com/A1mAssist/imessage-exporter-gui/releases/tag/v0.2.2) or [read the developer handoff](./docs/HANDOFF.md) to run the project from source.
+
 `iMessage Exporter GUI` is a desktop app for exporting Messages data with the
 [`imessage-exporter`](https://github.com/ReagentX/imessage-exporter) Rust engine
 built in. The installer bundles the imessage-exporter Rust engine, so it can
@@ -32,7 +34,7 @@ Choose the file for your system:
 
 - Windows: download the `.exe` installer for the recommended normal install.
 - Windows managed deployment: use the `.msi` when your deployment tooling expects MSI packages.
-- macOS Apple Silicon or Intel: download the `.dmg`.
+- macOS on Apple Silicon: download the `aarch64.dmg`. The v0.2.2 release has no Intel installer.
 
 The installers are not code-signed yet, so your system may show a safety warning:
 
